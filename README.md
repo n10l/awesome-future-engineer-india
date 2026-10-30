@@ -8,13 +8,15 @@
 
 > What to learn in college in India so AI makes you more valuable, not less: NPTEL courses, GATE 2027, internships and competitions for every branch.
 
-<p align="center">Updated regularly · Last update 27 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 30 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Computer Science](#computer-science)
 - [Electronics & Communication](#electronics--communication)
 - [Electrical & Electronics](#electrical--electronics)
+- [Mechanical Engineering](#mechanical-engineering)
+- [Automobile Engineering](#automobile-engineering)
 
 ## Computer Science
 
@@ -95,6 +97,72 @@
 
 - [GATE 2027 Electrical Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/EE_GATE2027_Syllabus.pdf) - Revised official syllabus for the GATE 2027 EE paper set by IIT Madras.
 - [NTPC Engineering Executive Trainee Recruitment](https://ntpc.co.in/index.php/jobs-ntpc) - NTPC careers page announcing Engineering Executive Trainee hiring through GATE scores.
+
+## Mechanical Engineering
+
+> **Focus on:** Python for engineering data · ML for design and surrogate models · Physics-informed ML for faster CFD/FEA · CAD as code (CadQuery, FreeCAD scripting) · Vision-based inspection and robotics
+
+### AI-Era Skills
+
+- [Python for Data Science (NPTEL)](https://nptel.ac.in/courses/106106212) - Four-week IIT Madras course on Python, NumPy and Pandas with regression and classification case studies.
+- [Machine Learning for Engineering and Science Applications (NPTEL)](https://nptel.ac.in/courses/106106198) - IIT Madras course from regression to CNNs and GANs, with heat transfer, CFD and topology optimization cases.
+- [Machine Learning for Core Engineering Disciplines (NPTEL)](https://nptel.ac.in/courses/127108778) - 12-week IISc course for non-CS branches covering statistics, ensembles, SVMs and neural networks with Python.
+
+### Core Subjects
+
+- [Engineering Mechanics (NPTEL)](https://nptel.ac.in/courses/112106286) - 12-week IIT Madras course on force systems, trusses, beams, friction, virtual work, kinematics and kinetics.
+- [Strength of Materials (NPTEL)](https://nptel.ac.in/courses/112106319) - IIT Madras and IIT Guwahati course on stress, strain, torsion, bending, deflection and failure theories.
+- [Engineering Thermodynamics (NPTEL)](https://nptel.ac.in/courses/112106320) - IIT Madras course on first and second laws, steam tables, control-volume analysis, entropy and power cycles.
+- [Introduction to Fluid Mechanics (NPTEL)](https://nptel.ac.in/courses/112105269) - IIT Kharagpur course on fluid statics, kinematics, Bernoulli, transport theorem, Navier-Stokes and pipe flow.
+- [Heat Transfer (NPTEL)](https://nptel.ac.in/courses/112101003) - IIT Bombay course on conduction, fins, transient conduction, convection, heat exchangers and radiation.
+- [Kinematics of Mechanisms and Machines (NPTEL)](https://nptel.ac.in/courses/112105268) - IIT Kharagpur course on mobility, linkages, velocity and acceleration analysis, robot kinematics and gears.
+- [Fundamentals of Manufacturing Processes (NPTEL)](https://nptel.ac.in/courses/112107219) - IIT Roorkee course on casting, forming, sheet metal, machining, welding and heat treatment.
+- [Basics of Finite Element Analysis-I (NPTEL)](https://nptel.ac.in/courses/112104193) - IIT Kanpur introduction to shape functions, weak forms, weighted residuals and beam elements.
+
+### Projects & Practice
+
+- [FOSSEE CFD Case Study Project](https://cfd.fossee.in/case-study-project) - IIT Bombay project where students solve open CFD case studies in OpenFOAM, with honoraria for accepted work.
+
+### Competitions
+
+- [e-Yantra](https://e-yantra.org/) - IIT Bombay robotics education initiative that runs an annual national robotics competition (eYRC).
+
+### Certifications & Programs
+
+- [NPTEL Internship](https://nptel.ac.in/internship) - Summer and winter research internships with IIT, IISc and IISER faculty for top NPTEL learners.
+
+### Higher Studies & Exams
+
+- [GATE 2027 Mechanical Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/ME_GATE2027_Syllabus.pdf) - Official revised ME paper syllabus published by IIT Madras; exams run 6-21 February 2027.
+- [NPTEL GATE Portal](https://gate.nptel.ac.in/) - Free GATE mock tests designed by IIT faculty plus video solutions to previous GATE papers.
+
+### Communities & Channels
+
+- [NPTEL](https://www.youtube.com/user/nptelhrd) - Official YouTube channel hosting IIT and IISc lecture videos across engineering disciplines.
+
+## Automobile Engineering
+
+> **Focus on:** EV powertrain, battery packs and BMS · Battery modelling with PyBaMM · ADAS and autonomy software (openpilot, CARLA) · CAN bus and software-defined vehicles · Model-based design and simulation
+
+### AI-Era Skills
+
+- [EV - Vehicle Dynamics and Electric Motor Drives (NPTEL)](https://nptel.ac.in/courses/108102121) - IIT Delhi course on EV and hybrid layouts, Simulink vehicle models, and DC and induction motor drives.
+
+### Core Subjects
+
+- [Fundamentals of Automotive Systems (NPTEL)](https://nptel.ac.in/courses/107106088) - IIT Madras course on IC engines, emissions, clutches, transmissions, brakes and ABS, steering and suspension.
+- [Vehicle Dynamics (NPTEL)](https://nptel.ac.in/courses/107106080) - IIT Madras lectures on longitudinal dynamics, load transfer, braking performance and tyre mechanics.
+- [IC Engines and Gas Turbines (NPTEL)](https://nptel.ac.in/courses/112103262) - IIT Guwahati course on engine cycles, fuel systems, combustion, alternative fuels and gas turbines.
+
+### Competitions
+
+- [SUPRA SAEINDIA](https://www.suprasaeindia.org/) - SAEINDIA's national Formula Student competition with combustion and electric car classes.
+- [SAEINDIA Student Competitions](https://www.saeindia.org/mobility-faculty-students/) - Hub for SAEINDIA student events including TIFAN, Efficycle, EV design challenges and drone challenges.
+- [TIFAN 2027](https://www.saeindia.org/tifan-2027/) - SAEINDIA agricultural machinery design and fabrication competition for engineering student teams.
+
+### Higher Studies & Exams
+
+- [GATE 2027 Test Papers and Syllabus](https://gate2027.iitm.ac.in/exam_papers_and_syllabus) - Official list of all 30 papers with revised syllabi; automobile graduates usually take the ME paper.
 
 ## Contributing
 
