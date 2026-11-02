@@ -8,7 +8,7 @@
 
 > What to learn in college in India so AI makes you more valuable, not less: NPTEL courses, GATE 2027, internships and competitions for every branch.
 
-<p align="center">Updated regularly · Last update 30 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 2 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -17,6 +17,7 @@
 - [Electrical & Electronics](#electrical--electronics)
 - [Mechanical Engineering](#mechanical-engineering)
 - [Automobile Engineering](#automobile-engineering)
+- [Aerospace Engineering](#aerospace-engineering)
 
 ## Computer Science
 
@@ -163,6 +164,32 @@
 ### Higher Studies & Exams
 
 - [GATE 2027 Test Papers and Syllabus](https://gate2027.iitm.ac.in/exam_papers_and_syllabus) - Official list of all 30 papers with revised syllabi; automobile graduates usually take the ME paper.
+
+## Aerospace Engineering
+
+> **Focus on:** Design optimisation (AeroSandbox, OpenMDAO) · CFD with adjoint optimisation (SU2) · ML for predictive maintenance · Drone autonomy with ROS 2 and PX4 · Spacecraft GNC simulation
+
+### AI-Era Skills
+
+- [Application of AI in Reliability Engineering - PHM (NPTEL)](https://nptel.ac.in/courses/127101001) - IIT Bombay course on sensors, physics of failure and deep learning for remaining-useful-life prediction.
+- [Principles of Perception and Planning for Aerial Vehicles (NPTEL)](https://nptel.ac.in/courses/101106001) - IIIT Hyderabad course on UAV SLAM, camera geometry, motion planning, and ROS 2 with PX4 and Gazebo.
+
+### Core Subjects
+
+- [Introduction to Aerospace Engineering - Flight (NPTEL)](https://nptel.ac.in/courses/101101079) - IIT Bombay course on the atmosphere, aerofoils, drag, propulsion, flight performance and stability.
+- [Fundamentals of Theoretical and Experimental Aerodynamics (NPTEL)](https://nptel.ac.in/courses/101105088) - IIT Kharagpur course on airfoils, finite wings and shocks, plus CFD basics, wind tunnels and PIV.
+- [Aircraft Stability and Control (NPTEL)](https://nptel.ac.in/courses/101104062) - IIT Kanpur course on static stability, trim, stick-free control, equations of motion and dynamic modes.
+- [Space Flight Mechanics (NPTEL)](https://nptel.ac.in/courses/101105083) - IIT Kharagpur course on orbital elements, Kepler's problem, perturbations, orbit determination and transfers.
+- [Rocket Propulsion (NPTEL)](https://nptel.ac.in/courses/101106082) - IIT Madras course on staging, nozzles, propellants, solid and liquid rockets and electric thrusters.
+
+### Competitions
+
+- [AeroTHON 2026](https://www.saeindia.org/aerothon2026/) - SAEINDIA aerospace student competition; 2026 tracks cover rotorcraft systems and advanced air mobility.
+
+### Higher Studies & Exams
+
+- [GATE 2027 Aerospace Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/AE_GATE2027_Syllabus.pdf) - Official revised AE paper syllabus published by IIT Madras for the February 2027 exam.
+- [Indian Institute of Space Science and Technology](https://www.iist.ac.in/) - Department of Space institute offering aerospace undergraduate, dual-degree, postgraduate and PhD programs.
 
 ## Contributing
 
