@@ -8,7 +8,7 @@
 
 > What to learn in college in India so AI makes you more valuable, not less: NPTEL courses, GATE 2027, internships and competitions for every branch.
 
-<p align="center">Updated regularly · Last update 2 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 6 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Mechanical Engineering](#mechanical-engineering)
 - [Automobile Engineering](#automobile-engineering)
 - [Aerospace Engineering](#aerospace-engineering)
+- [Civil Engineering](#civil-engineering)
 
 ## Computer Science
 
@@ -190,6 +191,45 @@
 
 - [GATE 2027 Aerospace Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/AE_GATE2027_Syllabus.pdf) - Official revised AE paper syllabus published by IIT Madras for the February 2027 exam.
 - [Indian Institute of Space Science and Technology](https://www.iist.ac.in/) - Department of Space institute offering aerospace undergraduate, dual-degree, postgraduate and PhD programs.
+
+## Civil Engineering
+
+> **Focus on:** OpenBIM with Python (IfcOpenShell, Bonsai) · Scripted structural and earthquake analysis (OpenSees) · Geospatial analysis (QGIS, Google Earth Engine, Bhuvan) · Computer vision for damage detection · Data-driven transport and water networks
+
+### AI-Era Skills
+
+- [Statistical and Machine Learning Methods: Basics and Applications (NPTEL)](https://nptel.ac.in/courses/105105001) - IIT Kharagpur civil course on statistics, copulas, regression, neural networks and ML for hydroclimatic data.
+
+### Core Subjects
+
+- [Structural Analysis-I (NPTEL)](https://nptel.ac.in/courses/105105166) - IIT Kharagpur course on trusses, deflections, influence lines, force and displacement methods and stiffness.
+- [Design of Reinforced Concrete Structures (NPTEL)](https://nptel.ac.in/courses/105105105) - IIT Kharagpur course on limit state design of RC beams, slabs, columns, footings and building frames.
+- [Design of Steel Structures (NPTEL)](https://nptel.ac.in/courses/105105162) - IIT Kharagpur course on bolted and welded connections, tension and compression members, beams and bases.
+- [Soil Mechanics/Geotechnical Engineering I (NPTEL)](https://nptel.ac.in/courses/105105168) - IIT Kharagpur course on soil classification, seepage, effective stress, shear strength and consolidation.
+- [Engineering Hydrology (NPTEL)](https://nptel.ac.in/courses/105103213) - IIT Guwahati course on precipitation, infiltration, streamflow, unit hydrographs and flood routing.
+- [Transportation Engineering I (NPTEL)](https://nptel.ac.in/courses/105101087) - IIT Bombay lectures on travel demand modelling, highway geometric design, pavement design and traffic flow.
+
+### Tools & Software
+
+- [Osdag](https://osdag.fossee.in/) - FOSSEE IIT Bombay's open-source steel design and detailing software following IS 800:2007.
+
+### Projects & Practice
+
+- [Bhuvan](https://bhuvan.nrsc.gov.in/) - ISRO's geoportal for Indian satellite imagery, thematic maps and geospatial data services.
+
+### Competitions
+
+- [ASCE India Student Symposium](https://studentsymposium.asce.org/india/) - Regional ASCE student competitions for Indian chapters; the 2027 edition is co-hosted by FISAT and MITS.
+- [Solar Decathlon India](https://sdichallenge.in/) - Net-zero energy and water building design challenge in which student teams work on real projects.
+
+### Certifications & Programs
+
+- [IGBC AP Associate](https://igbc.in/ap-associate-students) - Indian Green Building Council's student-level accreditation in green building fundamentals.
+
+### Higher Studies & Exams
+
+- [GATE 2027 Civil Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CE_GATE2027_Syllabus.pdf) - Official revised CE paper syllabus published by IIT Madras for the February 2027 exam.
+- [Staff Selection Commission](https://ssc.gov.in/) - Central recruitment body that runs the Junior Engineer exam for civil, mechanical and electrical graduates.
 
 ## Contributing
 
