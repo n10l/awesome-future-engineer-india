@@ -8,7 +8,7 @@
 
 > What to learn in college in India so AI makes you more valuable, not less: NPTEL courses, GATE 2027, internships and competitions for every branch.
 
-<p align="center">Updated regularly · Last update 8 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 13 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -19,6 +19,7 @@
 - [Automobile Engineering](#automobile-engineering)
 - [Aerospace Engineering](#aerospace-engineering)
 - [Civil Engineering](#civil-engineering)
+- [Chemical Engineering](#chemical-engineering)
 
 ## Computer Science
 
@@ -230,6 +231,36 @@
 
 - [GATE 2027 Civil Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CE_GATE2027_Syllabus.pdf) - Official revised CE paper syllabus published by IIT Madras for the February 2027 exam.
 - [Staff Selection Commission](https://ssc.gov.in/) - Central recruitment body that runs the Junior Engineer exam for civil, mechanical and electrical graduates.
+
+## Chemical Engineering
+
+> **Focus on:** Data science on process data · Process simulation (Aspen via NPTEL, DWSIM) · Equation-based optimisation (Pyomo, IDAES) · ML on molecules (RDKit) · Scientific Python (Cantera)
+
+### AI-Era Skills
+
+- [Data Science for Engineers (NPTEL)](https://nptel.ac.in/courses/106106179) - IIT Madras course by chemical engineering faculty on R, linear algebra, statistics, optimization and ML.
+- [Aspen Plus Simulation Software - A Basic Course for Beginners (NPTEL)](https://nptel.ac.in/courses/103103209) - IIT Guwahati course on flowsheeting, property methods and plant case studies such as methanol and ammonia.
+
+### Core Subjects
+
+- [Chemical Reaction Engineering - I (NPTEL)](https://nptel.ac.in/courses/103103153) - IIT Guwahati course on kinetics, batch data analysis, ideal reactor design, multiple reactions and RTD.
+- [Mass Transfer Operations - I (NPTEL)](https://nptel.ac.in/courses/103103145) - IIT Guwahati course on diffusion, mass transfer coefficients, gas absorption and distillation design.
+- [Chemical Engineering Thermodynamics (NPTEL)](https://nptel.ac.in/courses/103104151) - IIT Kanpur course on thermodynamic potentials, equations of state, fugacity, phase equilibria and reactions.
+- [Transport Phenomena (NPTEL)](https://nptel.ac.in/courses/103105128) - IIT Kharagpur course on shell balances, equations of change, boundary layers and transport analogies.
+- [Chemical Process Control (NPTEL)](https://nptel.ac.in/courses/103101142) - IIT Bombay course on process dynamics, PID control, stability, tuning, cascade and multivariable control.
+
+### Projects & Practice
+
+- [FOSSEE DWSIM Flowsheeting Project](https://dwsim.fossee.in/flowsheeting-project) - IIT Bombay project where students build open process flowsheets, with honoraria and prizes for accepted work.
+
+### Higher Studies & Exams
+
+- [GATE 2027 Chemical Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CH_GATE2027_Syllabus.pdf) - Official revised CH paper syllabus published by IIT Madras for the February 2027 exam.
+- [Prime Minister's Research Fellowship](https://www.pmrf.in/) - Government fellowship and research grant scheme for PhD scholars in science and engineering in India.
+
+### Communities & Channels
+
+- [Indian Institute of Chemical Engineers](https://www.iiche.org.in/) - Professional body running student chapters, the annual CHEMCON congress and the student SCHEMCON.
 
 ## Contributing
 
