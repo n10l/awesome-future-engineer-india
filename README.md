@@ -8,7 +8,7 @@
 
 > What to learn in college in India so AI makes you more valuable, not less: NPTEL courses, GATE 2027, internships and competitions for every branch.
 
-<p align="center">Updated regularly · Last update 15 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 21 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -20,6 +20,7 @@
 - [Aerospace Engineering](#aerospace-engineering)
 - [Civil Engineering](#civil-engineering)
 - [Chemical Engineering](#chemical-engineering)
+- [Robotics & Mechatronics](#robotics--mechatronics)
 
 ## Computer Science
 
@@ -261,6 +262,39 @@
 ### Communities & Channels
 
 - [Indian Institute of Chemical Engineers](https://www.iiche.org.in/) - Professional body running student chapters, the annual CHEMCON congress and the student SCHEMCON.
+
+## Robotics & Mechatronics
+
+> **Focus on:** ROS 2 with Nav2 and MoveIt 2 · Robot learning (LeRobot, low-cost SO-101 arms) · GPU simulation and sim-to-real (Isaac Lab, MuJoCo) · Perception and robot foundation models · Industrial automation and PLCs (GATE 2027 adds a Robotics & Automation paper)
+
+### AI-Era Skills
+
+- [Perception Algorithms for Autonomous Systems (NPTEL, IIT Kanpur)](https://nptel.ac.in/courses/127104001) - Course by Prof. Anirban Roy on sensing and perception methods used by autonomous robots and vehicles.
+
+### Core Subjects
+
+- [Robotics (NPTEL, IIT Kharagpur)](https://nptel.ac.in/courses/112105249) - Prof. D.K. Pratihar's core course on robot classification, workspace, kinematics and robot teaching.
+- [Robotics and Control: Theory and Practice (NPTEL, IIT Roorkee)](https://nptel.ac.in/courses/112107289) - Course by Prof. N. Sukavanam and Prof. M. Felix Orlando on modelling, planning and control of robots.
+- [Design of Mechatronic Systems (NPTEL, IIT Bombay)](https://nptel.ac.in/courses/112101304) - Project-based course by Prof. Prasanna Gandhi on developing integrated mechanical-electronic products.
+- [Industrial Automation and Control (NPTEL, IIT Kharagpur)](https://nptel.ac.in/courses/108105088) - Factory automation course: sensors, discrete and continuous control, actuators, industrial networks and CNC.
+- [Transducers for Instrumentation (NPTEL, IIT Delhi)](https://nptel.ac.in/courses/108102191) - Course on sensor physics, transduction techniques, signal conditioning and microcontroller interfacing.
+
+### Competitions & Programs
+
+- [e-Yantra Robotics Competition (eYRC)](https://portal.e-yantra.org/) - IIT Bombay's annual robotics competition for undergraduate engineering, science and polytechnic students.
+- [DD Robocon India](https://ddrobocon.iitd.ac.in/) - National robotics championship run by IIT Delhi, Prasar Bharati and STPI; winner goes to ABU Robocon.
+- [ISRO Robotics Challenge – URSC (IRoC-U)](https://www.isro.gov.in/ISRO_Robotics_Challenge_URSC_2026.html) - ISRO challenge for student teams building autonomous robots and drones for planetary exploration tasks.
+
+### Certifications & Internships
+
+- [e-Yantra Summer Internship Program (eYSIP)](https://e-yantra.org/eysip) - Paid summer internship at IIT Bombay for top performers in e-Yantra competitions.
+- [Science Academies' Summer Research Fellowship Programme](https://www.ias.ac.in/Science_Education/Summer_Research_Fellowships/) - Two-month summer research fellowships with Indian scientists, run by IASc, INSA and NASI.
+
+### Higher Studies & Exams
+
+- [GATE 2027 Robotics and Automation Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/RA_GATE2027_Syllabus.pdf) - Syllabus of the new GATE RA paper spanning mechatronics, robot kinematics, PLCs, control and machine design.
+- [GATE 2027 Instrumentation Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/IN_GATE2027_Syllabus.pdf) - Revised official syllabus for the GATE 2027 Instrumentation Engineering (IN) paper.
+- [Robotics Research Center, IIIT Hyderabad](https://robotics.iiit.ac.in/) - Research lab working on robot vision, navigation, UAV design and multi-robot systems.
 
 ## Contributing
 
