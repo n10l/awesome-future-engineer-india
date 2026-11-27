@@ -8,7 +8,7 @@
 
 > What to learn in college in India so AI makes you more valuable, not less: NPTEL courses, GATE 2027, internships and competitions for every branch.
 
-<p align="center">Updated regularly · Last update 22 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 27 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
@@ -23,6 +23,7 @@
 - [Civil Engineering](#civil-engineering)
 - [Chemical Engineering](#chemical-engineering)
 - [Robotics & Mechatronics](#robotics--mechatronics)
+- [Career & Opportunities](#career--opportunities)
 
 ## Computer Science
 
@@ -297,6 +298,46 @@
 - [GATE 2027 Robotics and Automation Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/RA_GATE2027_Syllabus.pdf) - Syllabus of the new GATE RA paper spanning mechatronics, robot kinematics, PLCs, control and machine design.
 - [GATE 2027 Instrumentation Engineering Syllabus](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/IN_GATE2027_Syllabus.pdf) - Revised official syllabus for the GATE 2027 Instrumentation Engineering (IN) paper.
 - [Robotics Research Center, IIIT Hyderabad](https://robotics.iiit.ac.in/) - Research lab working on robot vision, navigation, UAV design and multi-robot systems.
+
+## Career & Opportunities
+
+### Open Source Programs
+
+- [GirlScript Summer of Code](https://gssoc.girlscript.org/) - Large Indian open source program for contributors, mentors and project admins.
+- [Code for GoodTech (C4GT)](https://github.com/CodeForGoodTech/C4GT/wiki) - Yearly Dedicated Mentoring Program for contributing to Indian Digital Public Goods projects.
+- [Kharagpur Winter of Code](https://kwoc.kossiitkgp.org/) - IIT Kharagpur's 5-week online winter program for students new to open source, open to all colleges.
+
+### Internships
+
+- [AICTE National Internship Portal](https://internship.aicte-india.org/) - Government of India portal with free-to-apply internships from ministries, PSUs and companies.
+- [Internshala](https://internshala.com/) - Indian internship and fresher job platform listing 120K+ paid internships and jobs.
+- [ISRO Internship and Student Project Trainee Schemes](https://www.isro.gov.in/InternshipAndProjects.html) - Unpaid internships of up to 45 days and project trainee schemes at ISRO centres for Indian students.
+
+### Hackathons & Contests
+
+- [Smart India Hackathon](https://www.sih.gov.in/) - National hackathon by MoE's Innovation Cell and AICTE; colleges nominate teams via internal rounds.
+- [Devfolio](https://devfolio.co/) - Indian hackathon platform where one profile lets you apply to many hackathons.
+- [Unstop](https://unstop.com/) - Indian platform for student competitions, hackathons, quizzes and internships.
+
+### Research
+
+- [Summer Research Fellowship Programme](https://www.ias.ac.in/Programmes/Summer_Research_Fellowship_Programme/) - Two-month fellowships with Indian Academy scientists; the 2027 call closed on 30 Nov 2026.
+- [SURGE](https://surge.iitk.ac.in/) - IIT Kanpur's 8-week summer research internship for undergraduates; 2026 applications ran in February.
+- [Research Fellows Program at Microsoft Research India](https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india/) - Research roles of 1-2 years at MSR India for recent BTech/MTech graduates; applications open in January.
+
+### Higher Studies & Exams
+
+- [GATE 2027](https://gate2027.iitm.ac.in/) - Official exam site, organised by IIT Madras; exams run 6-21 Feb 2027 across 30 papers.
+- [GATE Overflow](https://gateoverflow.in/) - Community Q&A with solved previous-year GATE CSE questions and study resources.
+- [Centralized Counselling for M.Tech (CCMT)](https://ccmt.admissions.nic.in/) - Centralized M.Tech admissions counselling for NITs, IIITs and other institutes based on GATE scores.
+
+### Communities & Channels
+
+- [r/developersIndia](https://www.reddit.com/r/developersIndia/) - Indian developer subreddit for career questions, salaries, resumes and industry discussion.
+- [FOSS United](https://fossunited.org/) - Non-profit backing India's FOSS ecosystem with city communities, FOSS Clubs, grants and IndiaFOSS.
+- [take U forward](https://www.youtube.com/@takeUforward) - Striver's DSA and placement-prep videos, widely followed by Indian students.
+- [Gate Smashers](https://www.youtube.com/@GateSmashers) - Hindi lectures on B.Tech CSE subjects and GATE preparation.
+- [CodeWithHarry](https://www.youtube.com/@CodeWithHarry) - Hindi programming tutorials and full-length courses for beginners.
 
 ## Contributing
 
