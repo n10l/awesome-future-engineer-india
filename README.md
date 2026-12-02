@@ -28,6 +28,7 @@
 - [Chemical Engineering](#chemical-engineering)
 - [Robotics & Mechatronics](#robotics--mechatronics)
 - [Career & Opportunities](#career--opportunities)
+- [Related](#related)
 
 ## Computer Science
 
@@ -342,6 +343,13 @@
 - [take U forward](https://www.youtube.com/@takeUforward) - Striver's DSA and placement-prep videos, widely followed by Indian students.
 - [Gate Smashers](https://www.youtube.com/@GateSmashers) - Hindi lectures on B.Tech CSE subjects and GATE preparation.
 - [CodeWithHarry](https://www.youtube.com/@CodeWithHarry) - Hindi programming tutorials and full-length courses for beginners.
+
+## Related
+
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
 
 ## Contributing
 
