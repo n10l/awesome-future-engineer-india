@@ -6,9 +6,11 @@
 	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 </p>
 
+<p align="center">Editions: <a href="https://github.com/n10l/awesome-future-engineer#readme">🌍 Global</a> &nbsp;·&nbsp; <b>🇮🇳 India</b></p>
+
 > What to learn in college in India so AI makes you more valuable, not less: NPTEL courses, GATE 2027, internships and competitions for every branch.
 
-<p align="center">Updated regularly · Last update 27 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 2 December 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
