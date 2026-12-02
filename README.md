@@ -6,7 +6,7 @@
 	<a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 </p>
 
-<p align="center">Editions: <a href="https://github.com/n10l/awesome-future-engineer#readme">🌍 Global</a> &nbsp;·&nbsp; <b>🇮🇳 India</b></p>
+<p align="center">Editions: <a href="https://github.com/n10l/awesome-future-engineer#readme">🌍 Global</a> &nbsp;·&nbsp; <b>🇮🇳 India</b> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-us#readme">🇺🇸 US</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-uk#readme">🇬🇧 UK</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-canada#readme">🇨🇦 Canada</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-australia#readme">🇦🇺 Australia</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-europe#readme">🇪🇺 Europe</a> &nbsp;·&nbsp; <a href="https://github.com/n10l/awesome-future-engineer-asia#readme">🌏 Asia</a></p>
 
 > What to learn in college in India so AI makes you more valuable, not less: NPTEL courses, GATE 2027, internships and competitions for every branch.
 
